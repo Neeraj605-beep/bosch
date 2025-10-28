@@ -44,3 +44,38 @@ outputs/*
 data/*
 .vscode
 __pycache__
+
+# Data preparation outputs
+data_preparation/processed/
+data_preparation/features/
+data_preparation/consolidated/
+data_preparation/temp/
+
+# Model and visualization files
+*.json
+*.pkl
+*.joblib
+*.model
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+
+# Environment
+.env
+.venv/
+*.pyc
+*.pyo
+env/
+venv/
+
+# Large data files
+*.parquet
+*.h5
+*.hdf5
+
+# Reports with images
+reports/*.png
+reports/*.jpg
+reports/*.pdf
